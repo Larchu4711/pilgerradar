@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pilger_dark">#1A1208</color>
+    <color name="pilger_gold">#C8952A</color>
+    <color name="pilger_gold_light">#E8B84B</color>
+    <color name="pilger_brown">#3D2B0F</color>
+    <color name="pilger_parchment">#F7F0E0</color>
+</resources>

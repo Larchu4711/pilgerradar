@@ -1,0 +1,29 @@
+[build]
+  publish = "."
+  command = "echo 'Static PWA – no build step needed'"
+
+[[redirects]]
+  from = "/*"
+  to   = "/pilgerradar.html"
+  status = 200
+
+[[headers]]
+  for = "/pilgerradar.html"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"
+    Service-Worker-Allowed = "/"
+
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

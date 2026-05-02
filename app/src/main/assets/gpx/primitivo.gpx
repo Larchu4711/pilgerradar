@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1"
+     creator="PilgerRadar"
+     xmlns="http://www.topografix.com/GPX/1/1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Camino Primitivo</name>
+    <desc>Oviedo -> Santiago de Compostela</desc>
+  </metadata>
+  <trk>
+    <name>Camino Primitivo</name>
+    <trkseg>
+      <trkpt lat="43.362000" lon="-5.844000"/>
+      <trkpt lat="43.368500" lon="-5.900750"/>
+      <trkpt lat="43.375000" lon="-5.957500"/>
+      <trkpt lat="43.381500" lon="-6.014250"/>
+      <trkpt lat="43.388000" lon="-6.071000"/>
+      <trkpt lat="43.394000" lon="-6.124750"/>
+      <trkpt lat="43.400000" lon="-6.178500"/>
+      <trkpt lat="43.406000" lon="-6.232250"/>
+      <trkpt lat="43.412000" lon="-6.286000"/>
+      <trkpt lat="43.387000" lon="-6.328333"/>
+      <trkpt lat="43.362000" lon="-6.370667"/>
+      <trkpt lat="43.337000" lon="-6.413000"/>
+      <trkpt lat="43.320750" lon="-6.455500"/>
+      <trkpt lat="43.304500" lon="-6.498000"/>
+      <trkpt lat="43.288250" lon="-6.540500"/>
+      <trkpt lat="43.272000" lon="-6.583000"/>
+      <trkpt lat="43.258333" lon="-6.632333"/>
+      <trkpt lat="43.244667" lon="-6.681667"/>
+      <trkpt lat="43.231000" lon="-6.731000"/>
+      <trkpt lat="43.221667" lon="-6.781000"/>
+      <trkpt lat="43.212333" lon="-6.831000"/>
+      <trkpt lat="43.203000" lon="-6.881000"/>
+      <trkpt lat="43.182000" lon="-6.927500"/>
+      <trkpt lat="43.161000" lon="-6.974000"/>
+      <trkpt lat="43.140000" lon="-7.020500"/>
+      <trkpt lat="43.119000" lon="-7.067000"/>
+      <trkpt lat="43.108500" lon="-7.112500"/>
+      <trkpt lat="43.098000" lon="-7.158000"/>
+      <trkpt lat="43.087500" lon="-7.203500"/>
+      <trkpt lat="43.077000" lon="-7.249000"/>
+      <trkpt lat="43.066167" lon="-7.300000"/>
+      <trkpt lat="43.055333" lon="-7.351000"/>
+      <trkpt lat="43.044500" lon="-7.402000"/>
+      <trkpt lat="43.033667" lon="-7.453000"/>
+      <trkpt lat="43.022833" lon="-7.504000"/>
+      <trkpt lat="43.012000" lon="-7.555000"/>
+      <trkpt lat="42.995250" lon="-7.598250"/>
+      <trkpt lat="42.978500" lon="-7.641500"/>
+      <trkpt lat="42.961750" lon="-7.684750"/>
+      <trkpt lat="42.945000" lon="-7.728000"/>
+      <trkpt lat="42.938600" lon="-7.785000"/>
+      <trkpt lat="42.932200" lon="-7.842000"/>
+      <trkpt lat="42.925800" lon="-7.899000"/>
+      <trkpt lat="42.919400" lon="-7.956000"/>
+      <trkpt lat="42.913000" lon="-8.013000"/>
+      <trkpt lat="42.918333" lon="-8.062333"/>
+      <trkpt lat="42.923667" lon="-8.111667"/>
+      <trkpt lat="42.929000" lon="-8.161000"/>
+      <trkpt lat="42.923500" lon="-8.208250"/>
+      <trkpt lat="42.918000" lon="-8.255500"/>
+      <trkpt lat="42.912500" lon="-8.302750"/>
+      <trkpt lat="42.907000" lon="-8.350000"/>
+      <trkpt lat="42.900250" lon="-8.398750"/>
+      <trkpt lat="42.893500" lon="-8.447500"/>
+      <trkpt lat="42.886750" lon="-8.496250"/>
+      <trkpt lat="42.880000" lon="-8.545000"/>
+    </trkseg>
+  </trk>
+</gpx>

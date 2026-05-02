@@ -1,0 +1,36 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+proguard/
+
+# Keystore
+*.jks
+*.keystore
+release.keystore
+keystore.properties
+
+# Node / Server
+node_modules/
+server/dist/
+server/.env
+*.log
+npm-debug.log*
+
+# Editors
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/launch.json

@@ -1,0 +1,11 @@
+# Copy this file to local.properties and fill in your values.
+# local.properties is in .gitignore and will NOT be committed.
+
+# Path to your Android SDK
+sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+
+# OpenWeatherMap API key (free tier OK – https://openweathermap.org/api)
+OPENWEATHER_API_KEY=your_key_here
+
+# Optional: override the production Socket.io URL
+# PILGER_SOCKET_URL=https://pilgerradar-backend.onrender.com

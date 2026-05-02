@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1"
+     creator="PilgerRadar"
+     xmlns="http://www.topografix.com/GPX/1/1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Camino Ingles</name>
+    <desc>Ferrol -> Santiago de Compostela</desc>
+  </metadata>
+  <trk>
+    <name>Camino Ingles</name>
+    <trkseg>
+      <trkpt lat="43.484000" lon="-8.236000"/>
+      <trkpt lat="43.487000" lon="-8.196000"/>
+      <trkpt lat="43.490000" lon="-8.156000"/>
+      <trkpt lat="43.449000" lon="-8.163500"/>
+      <trkpt lat="43.408000" lon="-8.171000"/>
+      <trkpt lat="43.365000" lon="-8.185000"/>
+      <trkpt lat="43.322000" lon="-8.199000"/>
+      <trkpt lat="43.279000" lon="-8.213000"/>
+      <trkpt lat="43.244000" lon="-8.232500"/>
+      <trkpt lat="43.209000" lon="-8.252000"/>
+      <trkpt lat="43.174000" lon="-8.271500"/>
+      <trkpt lat="43.139000" lon="-8.291000"/>
+      <trkpt lat="43.110000" lon="-8.321400"/>
+      <trkpt lat="43.081000" lon="-8.351800"/>
+      <trkpt lat="43.052000" lon="-8.382200"/>
+      <trkpt lat="43.023000" lon="-8.412600"/>
+      <trkpt lat="42.994000" lon="-8.443000"/>
+      <trkpt lat="42.965500" lon="-8.468500"/>
+      <trkpt lat="42.937000" lon="-8.494000"/>
+      <trkpt lat="42.908500" lon="-8.519500"/>
+      <trkpt lat="42.880000" lon="-8.545000"/>
+    </trkseg>
+  </trk>
+</gpx>

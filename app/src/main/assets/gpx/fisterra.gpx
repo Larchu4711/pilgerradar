@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1"
+     creator="PilgerRadar"
+     xmlns="http://www.topografix.com/GPX/1/1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Weg nach Fisterra</name>
+    <desc>Santiago de Compostela -> Cabo Fisterra</desc>
+  </metadata>
+  <trk>
+    <name>Weg nach Fisterra</name>
+    <trkseg>
+      <trkpt lat="42.880000" lon="-8.545000"/>
+      <trkpt lat="42.886750" lon="-8.593250"/>
+      <trkpt lat="42.893500" lon="-8.641500"/>
+      <trkpt lat="42.900250" lon="-8.689750"/>
+      <trkpt lat="42.907000" lon="-8.738000"/>
+      <trkpt lat="42.913600" lon="-8.795400"/>
+      <trkpt lat="42.920200" lon="-8.852800"/>
+      <trkpt lat="42.926800" lon="-8.910200"/>
+      <trkpt lat="42.933400" lon="-8.967600"/>
+      <trkpt lat="42.940000" lon="-9.025000"/>
+      <trkpt lat="42.943333" lon="-9.079000"/>
+      <trkpt lat="42.946667" lon="-9.133000"/>
+      <trkpt lat="42.950000" lon="-9.187000"/>
+      <trkpt lat="42.944000" lon="-9.193000"/>
+      <trkpt lat="42.924500" lon="-9.229000"/>
+      <trkpt lat="42.905000" lon="-9.265000"/>
+    </trkseg>
+  </trk>
+</gpx>
